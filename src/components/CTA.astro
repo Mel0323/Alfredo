@@ -1,0 +1,32 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/logo-claro-cafe 1.png';
+---
+
+<section class="w-full bg-[#F5F5F5] py-12 px-6 lg:px-16 flex flex-col items-center text-center">
+  <div class="max-w-3xl mx-auto flex flex-col items-center">
+    
+    {/* Logo */}
+    <Image 
+      src={logo} 
+      alt="Logo Campos & Asociados" 
+      class="h-[55px] md:h-[70px] w-auto object-contain mb-6"
+    />
+
+    {/* Título */}
+    <h2 class="font-['Newsreader'] font-normal text-[28px] md:text-[36px] text-[#001020] leading-tight mb-3">
+      Soluciones legales a la medida de su industria
+    </h2>
+
+    {/* Subtítulo */}
+    <p class="font-['Manrope'] font-normal text-[15px] md:text-[16px] text-gray-600 max-w-xl leading-relaxed mb-8">
+      Conozca cómo nuestro equipo multidisciplinario puede<br class="hidden md:block" /> proteger la operatividad de su empresa.
+    </p>
+
+    {/* Botón */}
+    <a href="https://wa.me/573042814315?text=Hola,%20quisiera%20agendar%20una%20consulta%20legal." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-[#002036] text-white font-['Manrope'] font-medium text-[16px] px-10 py-4 hover:bg-[#003050] transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5">
+      Agendar Consulta
+    </a>
+    
+  </div>
+</section>

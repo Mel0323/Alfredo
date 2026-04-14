@@ -1,0 +1,74 @@
+---
+import { Image } from 'astro:assets';
+import fondo from '../assets/Fotografía_del_fondo_202603291842 1.jpg';
+import estatua from '../assets/Estatua.png';
+import mancha from '../assets/Ellipse 1.svg';
+import logo from '../assets/logo-claro-cafe 1.png';
+---
+
+<section id="inicio" class="relative w-full h-[85vh] min-h-[600px] flex flex-col overflow-hidden bg-[#0A1828]">
+  {/* Fondo con imagen y degradado */}
+  <div class="absolute inset-0 w-full h-full z-0">
+    <Image src={fondo} alt="Edificio Judicial" class="w-full h-full object-cover object-center" />
+    <div class="absolute inset-0" style="background: linear-gradient(to right, rgba(0,32,54,0.9) 0%, rgba(0,32,54,0.9) 50%, rgba(0,32,54,1) 95%);"></div>
+  </div>
+
+  <div class="relative z-10 w-full h-full flex flex-col max-w-[1920px] mx-auto text-white">
+    {/* Navbar */}
+    <nav class="w-full flex justify-between items-center px-[5%] lg:px-[100px] pt-[4vh] lg:pt-[5vh]">
+      {/* Logo importado */}
+      <div class="flex-shrink-0">
+        <Image src={logo} alt="Logo Campo & Asociados" class="h-[40px] lg:h-[55px] w-auto object-contain" />
+      </div>
+
+      <ul class="hidden md:flex items-center space-x-[2.5vw] lg:space-x-[30px] font-['Newsreader'] font-normal text-[24px]">
+        <li><a href="#inicio" class="hover:text-[#B3AD93] transition-colors whitespace-nowrap">Inicio</a></li>
+        <li><a href="#sectores" class="hover:text-[#B3AD93] transition-colors whitespace-nowrap">Sectores</a></li>
+        <li><a href="#areas" class="hover:text-[#B3AD93] transition-colors whitespace-nowrap">Áreas y Servicios</a></li>
+        <li><a href="#beneficios" class="hover:text-[#B3AD93] transition-colors whitespace-nowrap">Beneficios</a></li>
+        <li><a href="#nosotros" class="hover:text-[#B3AD93] transition-colors whitespace-nowrap">Nosotros</a></li>
+        <li><a href="#contacto" class="hover:text-[#B3AD93] transition-colors whitespace-nowrap ml-2">Contacto</a></li>
+      </ul>
+    </nav>
+    
+    {/* Contenido Principal */}
+    <div class="flex-grow flex flex-col lg:flex-row items-center justify-between w-full px-[5%] lg:px-[100px] pb-[4vh]">
+      
+      {/* Lado Izquierdo */}
+      <div class="flex flex-col items-start w-full lg:w-[60%] max-w-[750px] pt-[2vh] lg:pt-0 z-20">
+        <h1 class="font-['Playfair_Display'] text-[36px] lg:text-[44px] xl:text-[50px] text-[#B3AD93] leading-tight">
+          Firma Jurídica y Consultoría<br/>Legal en Cartagena
+        </h1>
+        
+        <p class="font-['Newsreader'] text-[18px] lg:text-[20px] xl:text-[22px] text-white mt-[3vh] lg:mt-[4vh] max-w-[550px] leading-snug">
+          Diseñados para ser el aliado estratégico de empresas y personas
+          naturales. Minimizamos sus riesgos legales con un enfoque preventivo
+          integral.
+        </p>
+        
+        <a href="https://wa.me/573042814315?text=Hola,%20quisiera%20agendar%20una%20consulta%20legal." target="_blank" rel="noopener noreferrer" class="mt-[4vh] lg:mt-[5vh] w-[227px] h-[56px] bg-[#B3AD93] text-white font-['Newsreader'] text-[20px] rounded-[5px] hover:bg-[#9a947c] transition-colors hover:shadow-lg flex items-center justify-center cursor-pointer border-none no-underline">
+          Agendar Consulta
+        </a>
+      </div>
+
+      {/* Lado Derecho (Estatua y mancha) */}
+      <div class="relative w-full lg:w-[40%] flex justify-center lg:justify-end items-center mt-[4vh] lg:mt-0 z-10 pointer-events-none">
+        
+        {/* Contenedor relativo centrado */}
+        <div class="relative w-[330px] h-[497px] flex justify-center items-center lg:mr-[2vw] xl:mr-[4vw]">
+          <Image 
+            src={mancha} 
+            alt="Elemento decorativo beige" 
+            class="absolute w-[329px] h-auto object-contain"
+          />
+          <Image 
+            src={estatua} 
+            alt="Estatua de la justicia" 
+            class="absolute w-[251px] h-auto object-contain drop-shadow-2xl z-10"
+          />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

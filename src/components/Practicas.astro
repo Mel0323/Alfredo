@@ -1,0 +1,300 @@
+---
+import vectorImg from '../assets/Vector.svg';
+---
+
+<section id="areas" class="bg-[#081F2D] py-28 font-['Newsreader',serif] relative border-b border-[#081F2D]">
+    <div class="max-w-[1360px] mx-auto px-6 md:px-10">
+        
+        <!-- Header Section -->
+        <div class="flex flex-col items-center mb-20 text-center">
+            <h2 class="text-[48px] md:text-[56px] leading-tight mb-6 tracking-wide">
+                <span class="text-white">Áreas de</span> <span class="italic text-[#B3AD93]">Práctica</span> <span class="text-white">&</span> <span class="text-[#B3AD93]">Servicios</span>
+            </h2>
+            <img src={vectorImg.src} alt="Decoración corporativa" class="w-full max-w-[500px] md:max-w-[700px] object-contain opacity-90" />
+        </div>
+
+        <!-- Main Workspace structure -->
+        <div class="flex flex-col w-full">
+            
+            <!-- Detached Editorial Tabs Navigation -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 w-full mb-12" role="tablist">
+                <button class="tab-button active bg-[#B3AD93] text-[#081F2D] border border-[#B3AD93] py-5 px-6 font-['Newsreader',serif] text-[20px] xl:text-[23px] transition-all duration-400 font-bold rounded-sm shadow-none transform hover:-translate-y-1" data-target="tab-corporativo" role="tab" aria-selected="true">
+                    Derecho Corporativo
+                </button>
+                <button class="tab-button bg-[#F9F8F6] text-[#081F2D] border border-transparent hover:border-[#081F2D] py-5 px-6 font-['Newsreader',serif] text-[20px] xl:text-[23px] transition-all duration-400 font-bold rounded-sm shadow-none transform hover:-translate-y-1" data-target="tab-tributario" role="tab" aria-selected="false">
+                    Derecho Tributario
+                </button>
+                <button class="tab-button bg-[#F9F8F6] text-[#081F2D] border border-transparent hover:border-[#081F2D] py-5 px-6 font-['Newsreader',serif] text-[20px] xl:text-[23px] transition-all duration-400 font-bold rounded-sm shadow-none transform hover:-translate-y-1" data-target="tab-inmobiliario" role="tab" aria-selected="false">
+                    Derecho Inmobiliario
+                </button>
+                <button class="tab-button bg-[#F9F8F6] text-[#081F2D] border border-transparent hover:border-[#081F2D] py-5 px-6 font-['Newsreader',serif] text-[20px] xl:text-[23px] transition-all duration-400 font-bold rounded-sm shadow-none transform hover:-translate-y-1" data-target="tab-ambiental" role="tab" aria-selected="false">
+                    Derecho Ambiental
+                </button>
+            </div>
+
+            <!-- Content Editorial Wrapper -->
+            <!-- Removing heavy borders/shadows, using pure flat aesthetic and strong typographic hierarchy -->
+            <div class="bg-white p-10 md:p-16 lg:p-20 relative min-h-[500px] border-t-4 border-[#081F2D]">
+                
+                <!-- Tab 1: Derecho Corporativo -->
+                <div id="tab-corporativo" class="tab-content block animate-fade-in font-['Manrope',sans-serif] text-[#111111]">
+                    
+                    <div class="max-w-5xl mb-10">
+                        <p class="font-normal text-[19px] leading-[1.8] text-[#111111] mb-8">
+                            Ofrecemos acompañamiento jurídico integral y consultoría estratégica para compañías en Colombia, desde su constitución hasta el cierre de operaciones.
+                        </p>
+                        
+                        <div class="space-y-8 mb-12">
+                            <div>
+                                <h4 class="font-bold text-[22px] text-black mb-2">1. Derecho Corporativo, Societario y Contractual</h4>
+                                <p class="font-normal text-[18px] leading-[1.8] text-[#111111]">
+                                    Gestión societaria, estructuración de vehículos de inversión, contratación mercantil integral y resolución técnica de conflictos.
+                                </p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-bold text-[22px] text-black mb-2">2. Protección al Consumidor y Cumplimiento Regulatorio</h4>
+                                <p class="font-normal text-[18px] leading-[1.8] text-[#111111]">
+                                    Estrategias de prevención y defensa en el régimen del consumidor, junto con asesoría especializada en regulación sectorial.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-8 text-[24px] font-bold text-black tracking-wider">
+                        Servicios
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 items-start">
+                        <!-- Portafolio 1 -->
+                        <div class="group p-6 -m-6 border-l-[3px] border-transparent hover:border-[#B3AD93] hover:bg-[#FDFCFB] transition-colors duration-400">
+                            <h4 class="font-bold text-[22px] text-black mb-6 pb-2 border-b border-[#EAE8DD]">Derecho Societario</h4>
+                            <ul class="font-normal text-[17px] leading-[1.6] space-y-3">
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Constitución de sociedades y sucursales de sociedades extranjeras.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Acuerdos de accionistas.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Reformas estatutarias.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Asesoría legal sobre los libros del comerciante.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Asistencia y acompañamiento en la toma de decisiones por parte de los órganos sociales.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Reorganización societaria.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Asistencia en el manejo de conflictos societarios.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Due Diligence en asuntos societarios.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Disolución y liquidación de sociedades.</span></li>
+                            </ul>
+                        </div>
+
+                        <!-- Portafolio 2 -->
+                        <div class="group p-6 -m-6 border-l-[3px] border-transparent hover:border-[#B3AD93] hover:bg-[#FDFCFB] transition-colors duration-400">
+                            <h4 class="font-bold text-[22px] text-black mb-6 pb-2 border-b border-[#EAE8DD]">Contratación civil y comercial</h4>
+                            <ul class="font-normal text-[17px] leading-[1.6] space-y-3">
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Contratos de colaboración empresarial (joint venture, cuentas en participación, entre otros).</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Contratos de fiducia mercantil.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Asuntos inherentes a establecimientos de comercio.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Contratos civiles y comerciales.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Due Diligence en asuntos civiles y comerciales.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Cobro pre-jurídico y coactivo (Procesos Ejecutivos) para recuperación de cartera.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Procesos de responsabilidad contractual y extracontractual.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Procesos declarativos y defensa judicial.</span></li>
+                            </ul>
+                        </div>
+
+                        <!-- Portafolio 3 -->
+                        <div class="group p-6 -m-6 border-l-[3px] border-transparent hover:border-[#B3AD93] hover:bg-[#FDFCFB] transition-colors duration-400">
+                            <h4 class="font-bold text-[22px] text-black mb-6 pb-2 border-b border-[#EAE8DD]">Protección al consumidor</h4>
+                            <ul class="font-normal text-[17px] leading-[1.6] space-y-3">
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Asesoría en cumplimiento de normas vigentes.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Defensa de quejas de protección al consumidor.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">•</span> <span>Redacción de términos de garantías.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Derecho Tributario -->
+                <div id="tab-tributario" class="tab-content hidden animate-fade-in font-['Manrope',sans-serif] text-[#111111]">
+                    
+                    <div class="max-w-5xl mb-14">
+                        <p class="font-normal text-[19px] leading-[1.8] text-[#111111]">
+                            Ofrecemos asesoría tributaria integral enfocada en la gestión corporativa, planeación fiscal de proyectos, y revisión técnica de modelos financieros, todo con el fin de asegurar la optimización legal de sus cargas tributarias y la mayor eficiencia en el flujo de capitales.
+                        </p>
+                    </div>
+
+                    <div class="mb-10 text-[22px] font-bold text-black uppercase tracking-wider">
+                        Portafolio de servicios:
+                    </div>
+                    
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                        <div class="group p-6 -m-6 border-l-[3px] border-transparent hover:border-[#B3AD93] hover:bg-[#FDFCFB] transition-colors duration-400">
+                            <h4 class="font-bold text-[24px] text-black mb-6 pb-2 border-b border-[#EAE8DD]">Asesoría y planeación tributaria</h4>
+                            <ul class="font-normal text-[18px] leading-[1.8] space-y-4">
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Asesoría y planeación fiscal permanente para personas y empresas.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Estructuración eficiente en fusiones, adquisiciones y reorganizaciones corporativas (nacionales e internacionales).</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Evaluación tributaria profunda aplicable a proyectos de inversión.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Auditorías preventivas, atención a requerimientos de la DIAN y reclamaciones sobre impuestos nacionales y locales.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 3: Derecho Inmobiliario -->
+                <div id="tab-inmobiliario" class="tab-content hidden animate-fade-in font-['Manrope',sans-serif] text-[#111111]">
+                    
+                    <div class="max-w-5xl mb-14">
+                        <p class="font-normal text-[19px] leading-[1.8] text-[#111111]">
+                            Entendemos a fondo la dinámica del mercado y las prioridades de su negocio. Proporcionamos consultoría integral y acompañamiento estratégico en la estructuración, negociación, formalización y cierre de toda clase de transacciones e inversiones en la industria inmobiliaria.
+                        </p>
+                    </div>
+
+                    <div class="mb-10 text-[22px] font-bold text-black uppercase tracking-wider">
+                        Portafolio de Servicios.
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16">
+                        <!-- Section 1 -->
+                        <div class="group p-6 -m-6 border-l-[3px] border-transparent hover:border-[#B3AD93] hover:bg-[#FDFCFB] transition-colors duration-400">
+                            <h4 class="font-bold text-[24px] text-black mb-6 pb-2 border-b border-[#EAE8DD]">Derecho inmobiliario</h4>
+                            <ul class="font-normal text-[18px] leading-[1.8] space-y-4">
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Asesoría integral y debida diligencia documental (Due Diligence).</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Estructuración de contratos inmobiliarios, compraventas y negocios fiduciarios.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Asesoría en responsabilidad civil derivada de la actividad de la construcción.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Representación técnica en disputas y litigios inmobiliarios.</span></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Section 2 -->
+                        <div class="group p-6 -m-6 border-l-[3px] border-transparent hover:border-[#B3AD93] hover:bg-[#FDFCFB] transition-colors duration-400">
+                            <h4 class="font-bold text-[24px] text-black mb-6 pb-2 border-b border-[#EAE8DD]">Derecho urbanístico</h4>
+                            <ul class="font-normal text-[18px] leading-[1.8] space-y-4">
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Asesoría en regulación, planes parciales y macro-proyectos urbanos/rurales.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Gestión y representación administrativa ante entidades locales y nacionales.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Resolución de conflictos en procesos contencioso-administrativos.</span></li>
+                            </ul>
+                        </div>
+
+                        <!-- Section 3 -->
+                        <div class="group p-6 -m-6 border-l-[3px] border-transparent hover:border-[#B3AD93] hover:bg-[#FDFCFB] transition-colors duration-400">
+                            <h4 class="font-bold text-[24px] text-black mb-6 pb-2 border-b border-[#EAE8DD]">Propiedad Horizontal</h4>
+                            <ul class="font-normal text-[18px] leading-[1.8] space-y-4">
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Estructuración de Reglamentos de Propiedad Horizontal y Manuales.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Debida diligencia y asesoría legal continua integral en la materia.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Acompañamiento corporativo a juntas y órganos de administración.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 4: Derecho Ambiental -->
+                <div id="tab-ambiental" class="tab-content hidden animate-fade-in font-['Manrope',sans-serif] text-[#111111]">
+                    
+                    <div class="max-w-5xl mb-14">
+                        <p class="font-normal text-[19px] leading-[1.8] text-[#111111] mb-6">
+                            Somos una práctica referente y especializada en materia ambiental que brinda servicios de consultoría estratégica en los ámbitos transaccional, regulatorio (permisos), elaboración técnica y acompañamiento jurídico, gestión administrativa ambiental, sancionatorio y social para todos los sectores productivos.
+                        </p>
+                        <p class="font-normal text-[19px] leading-[1.8] text-[#111111]">
+                            Nuestra firma acompaña a inversionistas nacionales e internacionales en la detección y gestión de riesgos legales de carácter ambiental y social. Diseñamos rutas de acción que no solo aseguran el cumplimiento estricto de la normativa vigente, sino que también permiten a nuestros clientes alinear sus operaciones con los más altos estándares ESG (Ambientales, Sociales y de Gobernanza).
+                        </p>
+                    </div>
+
+                    <div class="mb-10 text-[22px] font-bold text-black uppercase tracking-wider">
+                        Portafolio de servicios:
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16 items-start">
+                        <!-- Section 1 -->
+                        <div class="group p-6 -m-6 border-l-[3px] border-transparent hover:border-[#B3AD93] hover:bg-[#FDFCFB] transition-colors duration-400">
+                            <h4 class="font-bold text-[22px] xl:text-[24px] text-black mb-6 pb-2 border-b border-[#EAE8DD]">Asesoría Legal Ambiental</h4>
+                            <ul class="font-normal text-[18px] leading-[1.8] space-y-4">
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Asesoría en derecho regulatorio ambiental.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Auditoría ambiental técnica y jurídica.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Asesoría legal para la presentación de solicitudes de licencias, permisos y autorizaciones ante las autoridades ambientales del orden nacional, regional y local.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Asesoría legal en procedimientos sancionatorios ambientales, acciones civiles y constitucionales y procesos penales ambientales.</span></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Section 2 -->
+                        <div class="group p-6 -m-6 border-l-[3px] border-transparent hover:border-[#B3AD93] hover:bg-[#FDFCFB] transition-colors duration-400">
+                            <h4 class="font-bold text-[22px] xl:text-[24px] text-black mb-6 pb-2 border-b border-[#EAE8DD]">Asesoría Jurídica en Procesos Administrativos Sancionatorios Ambientales</h4>
+                            <ul class="font-normal text-[18px] leading-[1.8] space-y-4">
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Asesoría en litigios ambientales y acciones constitucionales (tutelas, acciones populares y de grupo).</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Asesoría en procesos administrativos sancionatorios ambientales.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Asesoría para diseñar estrategias para mitigar impactos legales derivados de conflictos ambientales.</span></li>
+                            </ul>
+                        </div>
+
+                        <!-- Section 3 -->
+                        <div class="group p-6 -m-6 border-l-[3px] border-transparent hover:border-[#B3AD93] hover:bg-[#FDFCFB] transition-colors duration-400">
+                            <h4 class="font-bold text-[22px] xl:text-[24px] text-black mb-6 pb-2 border-b border-[#EAE8DD]">Asesoría en Proyectos Ambientales</h4>
+                            <ul class="font-normal text-[18px] leading-[1.8] space-y-4">
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Análisis regulatorio, técnico y estratégico para la estructuración y desarrollo de proyectos.</span></li>
+                                <li class="flex items-start"><span class="text-[#B3AD93] font-bold mr-3 mt-[2px]">—</span> <span>Asesoría jurídica y técnica en la evaluación de riesgos y planificación ambiental para el desarrollo de todo tipo de proyectos.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .animate-fade-in {
+        animation: fadeIn 0.4s ease-out forwards;
+    }
+    
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(12px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+
+<script>
+    function setupTabs() {
+        const buttons = document.querySelectorAll('.tab-button');
+        const contents = document.querySelectorAll('.tab-content');
+
+        if (!buttons.length || !contents.length) return;
+
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Reset all tabs
+                buttons.forEach(btn => {
+                    // Inactive state style
+                    btn.classList.remove('bg-[#B3AD93]', 'text-[#081F2D]', 'border-[#B3AD93]');
+                    btn.classList.add('bg-[#F9F8F6]', 'text-[#081F2D]', 'border-transparent', 'hover:border-[#081F2D]');
+                    btn.setAttribute('aria-selected', 'false');
+                });
+                
+                // Activate clicked tab
+                button.classList.remove('bg-[#F9F8F6]', 'text-[#081F2D]', 'border-transparent', 'hover:border-[#081F2D]');
+                button.classList.add('bg-[#B3AD93]', 'text-[#081F2D]', 'border-[#B3AD93]');
+                button.setAttribute('aria-selected', 'true');
+
+                // Hide all content
+                contents.forEach(content => {
+                    content.classList.add('hidden');
+                    content.classList.remove('block');
+                });
+
+                // Show related content
+                const targetId = button.getAttribute('data-target');
+                if(targetId) {
+                    const targetContent = document.getElementById(targetId);
+                    if (targetContent) {
+                        targetContent.classList.remove('hidden');
+                        targetContent.classList.add('block');
+                    }
+                }
+            });
+        });
+    }
+
+    // Run on initial load and view transitions
+    document.addEventListener('DOMContentLoaded', setupTabs);
+    document.addEventListener('astro:page-load', setupTabs);
+</script>

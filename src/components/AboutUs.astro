@@ -1,0 +1,114 @@
+---
+import { Image } from 'astro:assets';
+import bgImage from '../assets/sala de juntas.jpg';
+---
+
+<section id="nosotros" class="relative w-full py-24 px-6 lg:px-16 flex justify-center items-center overflow-hidden">
+  {/* Imagen de fondo */}
+  <Image 
+    src={bgImage} 
+    alt="Sala de juntas - Excelencia a su Servicio" 
+    class="absolute inset-0 w-full h-full object-cover" 
+  />
+  
+  {/* Overlay oscuro semitransparente */}
+  <div class="absolute inset-0 bg-[#001020]/85"></div>
+
+  {/* Contenedor principal de dos columnas */}
+  <div class="relative z-10 w-full max-w-[1400px] grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+    
+    {/* Columna Izquierda: Textos */}
+    <div class="flex flex-col text-white">
+      <h2 class="font-['Newsreader'] italic text-[48px] leading-tight mb-8">
+        <span class="text-[#B3AD93]">Excelencia</span> <span class="text-white">a su Servicio</span>
+      </h2>
+      <p class="font-['Manrope'] font-normal text-[18px] md:text-[20px] leading-relaxed text-white text-justify">
+        CAMPOS & ASOCIADOS es una firma multidisciplinaria especializada en asesoría jurídica corporativa. Diseñados para ser el socio estratégico de sus negocios, actuamos bajo la premisa del Derecho Preventivo: analizamos su entorno, optimizamos sus decisiones y blindamos su contratación para garantizar su seguridad jurídica y rentabilidad.
+      </p>
+    </div>
+
+    {/* Columna Derecha: Acordeones (Misión y Visión) */}
+    <div class="flex flex-col gap-6 w-full">
+      
+      {/* Acordeón 1: Misión */}
+      <div class="accordion-item bg-white/95 backdrop-blur-sm rounded-xl shadow-[0_8px_30px_rgb(0,0,0,0.12)] border border-white/20 overflow-hidden text-gray-800 transition-all duration-300">
+        <button class="accordion-header w-full flex items-center justify-between px-8 py-6 text-left focus:outline-none hover:bg-gray-50/80 transition-colors">
+          <h3 class="font-['Playfair_Display'] text-[26px] font-semibold text-[#001020]">Misión</h3>
+          <svg class="accordion-icon w-7 h-7 text-[#B3AD93] transition-transform duration-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="accordion-content grid grid-rows-[0fr] transition-[grid-template-rows] duration-400 ease-in-out">
+          <div class="overflow-hidden">
+            <div class="px-8 pb-8 pt-2 font-['Manrope'] text-[17px] md:text-[18px] leading-relaxed text-gray-600 text-justify">
+              Brindar soluciones jurídicas integrales y personalizadas en el ámbito del Derecho Corporativo, Civil y Comercial, de Propiedad Horizontal, Urbanístico, Tributario y Ambiental. A través de un equipo de consultores y litigantes expertos, protegemos el patrimonio y la operatividad de nuestros clientes mediante la asesoría preventiva y la gestión estratégica de conflictos. Actuamos bajo estrictos valores éticos para generar la confianza y seguridad jurídica que el entorno empresarial, social y que los negocios exigen.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Acordeón 2: Visión */}
+      <div class="accordion-item bg-white/95 backdrop-blur-sm rounded-xl shadow-[0_8px_30px_rgb(0,0,0,0.12)] border border-white/20 overflow-hidden text-gray-800 transition-all duration-300">
+        <button class="accordion-header w-full flex items-center justify-between px-8 py-6 text-left focus:outline-none hover:bg-gray-50/80 transition-colors">
+          <h3 class="font-['Playfair_Display'] text-[26px] font-semibold text-[#001020]">Visión</h3>
+          <svg class="accordion-icon w-7 h-7 text-[#B3AD93] transition-transform duration-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="accordion-content grid grid-rows-[0fr] transition-[grid-template-rows] duration-400 ease-in-out">
+          <div class="overflow-hidden">
+            <div class="px-8 pb-8 pt-2 font-['Manrope'] text-[17px] md:text-[18px] leading-relaxed text-gray-600 text-justify">
+              Para el año 2030, CAMPO & ASOCIADOS será reconocida como la firma consultora de referencia para el sector privado en la región, destacándose por su especialidad en derecho corporativo, societario, tributario, urbanístico, de propiedad horizontal, ambiental y contractual. Aspiramos a consolidar una red de alianzas estratégicas que nos permita ofrecer un servicio integral de alta competitividad a nivel nacional.
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+  function initAccordions() {
+    const accordions = document.querySelectorAll('.accordion-item');
+    
+    accordions.forEach(accordion => {
+      const header = accordion.querySelector('.accordion-header');
+      const content = accordion.querySelector('.accordion-content');
+      const icon = accordion.querySelector('.accordion-icon');
+      
+      header?.addEventListener('click', () => {
+        const isOpen = content?.classList.contains('grid-rows-[1fr]');
+        
+        // Cerrar otros acordeones si se desea un comportamiento de acordeón único
+        accordions.forEach(acc => {
+          if (acc !== accordion) {
+            acc.querySelector('.accordion-content')?.classList.remove('grid-rows-[1fr]');
+            acc.querySelector('.accordion-content')?.classList.add('grid-rows-[0fr]');
+            acc.querySelector('.accordion-icon')?.classList.remove('rotate-180');
+          }
+        });
+
+        // Alternar estado del actual
+        if (isOpen) {
+          content?.classList.remove('grid-rows-[1fr]');
+          content?.classList.add('grid-rows-[0fr]');
+          icon?.classList.remove('rotate-180');
+        } else {
+          content?.classList.remove('grid-rows-[0fr]');
+          content?.classList.add('grid-rows-[1fr]');
+          icon?.classList.add('rotate-180');
+        }
+      });
+    });
+  }
+
+  // Soporte para carga normal y View Transitions (si aplica)
+  document.addEventListener('astro:page-load', initAccordions);
+  if (!document.startViewTransition) {
+    initAccordions();
+  } else {
+    // Si no usa astro:page-load o es la carga inicial en astro clásico:
+    document.addEventListener("DOMContentLoaded", initAccordions);
+  }
+</script>

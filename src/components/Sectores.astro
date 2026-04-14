@@ -1,0 +1,111 @@
+---
+import infraImage from "../assets/imagen_de_construccion_202604071949 1.jpg";
+import energiaImage from "../assets/Torre_eléctrica_de_202604071949 1.jpg";
+import manuImage from "../assets/imagen_de_manufactura_202604071950 1.jpg";
+import saludImage from "../assets/Hospital_interior_with_202604071941 1.jpg";
+import finImage from "../assets/image 1.jpg";
+import telecoImage from "../assets/Satellite_antenna_telecommunicat…_202604071952 1.jpg";
+import hotelImage from "../assets/imagen_de_hoteleria,_202604071952 1.jpg";
+
+const sectorsData = [
+  {
+    title: "Infraestructura y\nConstrucción",
+    image: infraImage.src,
+    hoverText: "Acompañamiento en la gestión predial de proyectos de infraestructura y responsabilidad civil derivada de la construcción.",
+    whatsapp: "https://wa.me/573042814315?text=Hola%20estoy%20interesado%20en%20asesoría%20sobre%20infraestructura%20y%20construcción"
+  },
+  {
+    title: "Energía",
+    image: energiaImage.src,
+    hoverText: "Asesoría en derecho regulatorio ambiental, evaluación de riesgos y planificación para el desarrollo de proyectos.",
+    whatsapp: "https://wa.me/573042814315?text=Hola%20estoy%20interesado%20en%20asesoría%20sobre%20proyectos%20del%20sector%20energía"
+  },
+  {
+    title: "Manufactura",
+    image: manuImage.src,
+    hoverText: "Redacción y negociación de contratos mercantiles, incluyendo esquemas de distribución, franquicias y maquilas.",
+    whatsapp: "https://wa.me/573042814315?text=Hola%20estoy%20interesado%20en%20asesoría%20para%20el%20sector%20manufactura"
+  },
+  {
+    title: "Salud",
+    image: saludImage.src,
+    hoverText: "Acompañamiento jurídico integral diseñado para atender las necesidades del sector, desde la constitución hasta el cierre.",
+    whatsapp: "https://wa.me/573042814315?text=Hola%20estoy%20interesado%20en%20asesoría%20jurídica%20para%20el%20sector%20salud"
+  },
+  {
+    title: "Servicios\nFinancieros",
+    image: finImage.src,
+    hoverText: "Revisión técnica de modelos financieros de inversión y cumplimiento del régimen cambiario, fiscal y laboral.",
+    whatsapp: "https://wa.me/573042814315?text=Hola%20estoy%20interesado%20en%20asesoría%20para%20servicios%20financieros"
+  },
+  {
+    title: "Telecomunicaciones",
+    image: telecoImage.src,
+    hoverText: "Estrategias de prevención, cumplimiento regulatorio y defensa frente a investigaciones administrativas.",
+    whatsapp: "https://wa.me/573042814315?text=Hola%20estoy%20interesado%20en%20asesoría%20para%20telecomunicaciones"
+  },
+  {
+    title: "Hotelería",
+    image: hotelImage.src,
+    hoverText: "Asistencia en asuntos inherentes a establecimientos de comercio y derecho laboral, inmobiliario y societario.",
+    whatsapp: "https://wa.me/573042814315?text=Hola%20estoy%20interesado%20en%20asesoría%20para%20el%20sector%20hotelero"
+  }
+];
+---
+
+<section id="sectores" class="relative bg-[#F5F5F5] py-20 overflow-hidden font-['Newsreader',serif]">
+  <!-- Decorative Background Curves -->
+  <svg class="absolute top-0 left-0 w-full h-full pointer-events-none opacity-50" viewBox="0 0 1440 800" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M-100 200 C 400 400, 800 0, 1500 200" stroke="#D4AF37" stroke-width="0.5" fill="none" opacity="0.4"/>
+    <path d="M-100 600 C 300 800, 1000 400, 1500 700" stroke="#D4AF37" stroke-width="0.5" fill="none" opacity="0.4"/>
+    <path d="M-100 250 C 500 500, 1100 -50, 1500 300" stroke="#D4AF37" stroke-width="0.5" fill="none" opacity="0.2"/>
+  </svg>
+
+  <div class="relative z-10 max-w-[1400px] xl:max-w-[1600px] mx-auto px-4 md:px-8">
+    <!-- Header text -->
+    <div class="text-center mb-16 flex flex-col items-center">
+      <h2 class="text-[48px] leading-[48px] text-black mb-4">
+        Sectores que <span class="italic">Atendemos</span>
+      </h2>
+      <p class="font-['Manrope',sans-serif] text-[20px] text-[#555555] max-w-[600px] leading-relaxed">
+        Actuamos como consultores externos estratégicos para compañías en Colombia, abarcando sectores críticos.
+      </p>
+    </div>
+
+    <!-- Grid wrapper -->
+    <div class="flex flex-wrap justify-center gap-4">
+        {sectorsData.map(sector => (
+            <div class="group relative aspect-[4/3] w-full sm:w-[calc(50%-0.5rem)] md:w-[calc(25%-0.75rem)] overflow-hidden shadow-sm bg-black">
+                <img src={sector.image} alt={sector.title} class="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-105 opacity-100 group-hover:opacity-80" />
+                <!-- Base overlay to ensure text is always readable -->
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent transition-opacity duration-500 group-hover:opacity-0"></div>
+                
+                <!-- Bottom-left title -->
+                <div class="absolute bottom-6 left-6 z-10 w-[90%] text-white transition-all duration-500 group-hover:-translate-y-4 group-hover:opacity-0">
+                    <h3 class="text-[24px] lg:text-[28px] xl:text-[32px] leading-tight whitespace-pre-line drop-shadow-md pb-2">{sector.title}</h3>
+                </div>
+
+                <!-- Hover Text Overlay & CTA -->
+                <div class="absolute inset-0 z-20 flex px-6 py-6 flex-col items-center justify-between opacity-0 transition-opacity duration-500 group-hover:opacity-100 bg-black/50">
+                    
+                    <!-- Vertical Spacer Top -->
+                    <div class="flex-grow"></div>
+                    
+                    <!-- Description vertically centered text -->
+                    <p class="font-['Manrope',sans-serif] text-[14px] xl:text-[15px] text-gray-100 leading-normal text-center w-full px-2">
+                        {sector.hoverText}
+                    </p>
+
+                    <!-- Spacer Bottom (pushes button to bottom) -->
+                    <div class="flex-grow"></div>
+
+                    <!-- Individual CTA WhatsApp Button -->
+                    <a href={sector.whatsapp} target="_blank" rel="noopener noreferrer" class="mb-2 bg-[#1A233A] text-white font-['Manrope',sans-serif] text-[14px] px-6 py-2 xl:px-8 xl:py-3 hover:bg-[#B3AD93] transition-all duration-300 shadow-md">
+                        Consúltenos
+                    </a>
+                </div>
+            </div>
+        ))}
+    </div>
+  </div>
+</section>
